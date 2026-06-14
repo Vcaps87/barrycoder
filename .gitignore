@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.vite/
+coverage/
+
+.env
+.env.local
+.env.*.local
+
+*.log
+vite-dev*.log
+.edge-responsive-profile/
+.chrome-responsive-profile/
+.chrome-responsive-*/
+.chrome-*-qa-profile*/
+tests/responsive-screenshots/*.png
+first prompt/
+docs/*
+!docs/screenshots/
+!docs/screenshots/*.png
+bazcoderbckgnd.png
+/fish.png
+
+.DS_Store
+Thumbs.db

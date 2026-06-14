@@ -1,0 +1,9 @@
+{
+  "name": "express-missing-start",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.18.2"
+  }
+}
