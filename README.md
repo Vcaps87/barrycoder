@@ -2,6 +2,8 @@
 
 **The safety checklist for people building apps with AI.**
 
+👉 Try Barry Coder: https://barry-coder.netlify.app/
+
 Barry Coder is a free, local-first browser app for vibe coders, indie builders, founders, and anyone using tools like Codex, Cursor, Claude Code, Lovable, Bolt, or Replit to build software.
 
 Choose a project ZIP locally and Barry checks the obvious stuff before you ship: project structure, deployment risks, environment variables, route mismatches, and debugging context.
